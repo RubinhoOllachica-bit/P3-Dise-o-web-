@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #f4f6f9;
+}
+
+/* Encabezado */
+
+header{
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1{
+    margin-bottom: 10px;
+}
+
+/* Menú */
+
+nav{
+    text-align: center;
+    margin: 20px;
+}
+
+nav button{
+    padding: 12px 25px;
+    border: none;
+    background: #1565c0;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+nav button:hover{
+    background: #0d47a1;
+}
+
+/* Secciones */
+
+section{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,.2);
+    margin-bottom: 30px;
+}
+
+h2,h3{
+    margin-bottom: 15px;
+    color: #0d47a1;
+}
+
+/* Formularios */
+
+input{
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+section button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: green;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+section button:hover{
+    background: darkgreen;
+}
+
+/* Tabla */
+
+.table-responsive{
+    overflow-x: auto;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td{
+    border: 1px solid #ddd;
+}
+
+th{
+    background: #1565c0;
+    color: white;
+}
+
+th, td{
+    padding: 10px;
+    text-align: center;
+}
+
+.eliminar{
+    background: red !important;
+}
+
+.editar{
+    background: orange !important;
+}
+
+/* Ocultar secciones */
+
+.oculto{
+    display: none;
+}
+
+/* TABLETS */
+
+@media (max-width: 768px){
+
+    section{
+        width: 95%;
+        padding: 15px;
+    }
+
+    nav button{
+        width: 100%;
+        max-width: 300px;
+    }
+
+    th, td{
+        font-size: 14px;
+    }
+}
+
+/* MÓVILES */
+
+@media (max-width: 480px){
+
+    header h1{
+        font-size: 1.5rem;
+    }
+
+    header p{
+        font-size: 14px;
+    }
+
+    input{
+        font-size: 14px;
+    }
+
+    th, td{
+        font-size: 12px;
+        padding: 8px;
+    }
+}

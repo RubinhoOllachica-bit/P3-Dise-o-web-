@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universidad Tecnológica XYZ</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>UNIVERSIDAD TECNOLÓGICA XYZ</h1>
+        <p>Sistema de Gestión Académica</p>
+    </header>
+
+    <nav>
+        <button onclick="mostrarSeccion('estudiantes')">
+            Estudiantes
+        </button>
+
+        <button onclick="mostrarSeccion('cursos')">
+            Cursos
+        </button>
+    </nav>
+
+    <section id="estudiantes">
+
+        <h2>Gestión de Estudiantes</h2>
+
+        <input type="hidden" id="idEstudiante">
+
+        <input type="text"
+               id="codigoEst"
+               placeholder="Código">
+
+        <input type="text"
+               id="nombreEst"
+               placeholder="Nombres">
+
+        <input type="text"
+               id="apellidoEst"
+               placeholder="Apellidos">
+
+        <input type="email"
+               id="correoEst"
+               placeholder="Correo">
+
+        <input type="text"
+               id="carreraEst"
+               placeholder="Carrera">
+
+        <button onclick="guardarEstudiante()">
+            Guardar Estudiante
+        </button>
+
+        <br><br>
+
+        <input type="text"
+               id="buscarEstudiante"
+               placeholder="Buscar estudiante..."
+               onkeyup="listarEstudiantes()">
+
+        <div class="table-responsive">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Código</th>
+                        <th>Nombres</th>
+                        <th>Apellidos</th>
+                        <th>Correo</th>
+                        <th>Carrera</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaEstudiantes"></tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================== CURSOS ===================== -->
+
+    <section id="cursos" class="oculto">
+
+        <h2>Gestión de Cursos</h2>
+
+        <input type="hidden" id="idCurso">
+
+        <input type="text"
+               id="codigoCurso"
+               placeholder="Código">
+
+        <input type="text"
+               id="nombreCurso"
+               placeholder="Nombre del Curso">
+
+        <input type="number"
+               id="creditosCurso"
+               placeholder="Créditos">
+
+        <input type="text"
+               id="docenteCurso"
+               placeholder="Docente">
+
+        <button onclick="guardarCurso()">
+            Guardar Curso
+        </button>
+
+        <br><br>
+
+        <input type="text"
+               id="buscarCurso"
+               placeholder="Buscar curso..."
+               onkeyup="listarCursos()">
+
+        <div class="table-responsive">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Código</th>
+                        <th>Nombre</th>
+                        <th>Créditos</th>
+                        <th>Docente</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tablaCursos"></tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
